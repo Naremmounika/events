@@ -1,0 +1,39 @@
+POST http://localhost:3000/signup
+Content-Type: application/json
+
+{
+  "name": "tanmay",
+  "email": "tanmay@gmail.com",
+  "password": "123456"
+}
+###
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "email": "tanmay@gmail.com",
+  "password": "123456"
+}
+###
+POST http://localhost:3000/api/meetings
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJyYW5kb21AZ21haWwuY29tIiwiaWF0IjoxNzcxMTMwMzk4LCJleHAiOjE3NzExMzM5OTh9.9kBPC_W9SBYwuy8OAtiqCtH3om26TMsWnbjLwx45EcI
+Content-Type: application/json
+
+{
+  "title": "Tech Meetup",
+  "description": "React developers meetup",
+  "location": "Hyderabad",
+  "date": "2026-03-10",
+  "organizer": "Google Dev Group",
+  "capacity": 100
+}
+###
+GET  http://localhost:3000/api/meetings
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJyYW5kb21AZ21haWwuY29tIiwiaWF0IjoxNzcxMTMwMzk4LCJleHAiOjE3NzExMzM5OTh9.9kBPC_W9SBYwuy8OAtiqCtH3om26TMsWnbjLwx45EcI
+###
+POST http://localhost:3000/api/register-event/1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJyYW5kb21AZ21haWwuY29tIiwiaWF0IjoxNzcxMTMwMzk4LCJleHAiOjE3NzExMzM5OTh9.9kBPC_W9SBYwuy8OAtiqCtH3om26TMsWnbjLwx45EcI
+###
+GET http://localhost:3000/api/my-registrations
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJyYW5kb21AZ21haWwuY29tIiwiaWF0IjoxNzcxMTMwMzk4LCJleHAiOjE3NzExMzM5OTh9.9kBPC_W9SBYwuy8OAtiqCtH3om26TMsWnbjLwx45EcI
+###
